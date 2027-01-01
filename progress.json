@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:52:39.807Z",
+  "generated_at": "2027-01-01T17:59:24.264Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -52,6 +52,19 @@
       "last_pushed_at": "2027-01-01T17:52:39.123Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:how-much-stretch": {
+      "kind": "intuition",
+      "id": "how-much-stretch",
+      "title": "How much does it stretch?",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/how-much-stretch",
+      "path": "intuition/how-much-stretch-how-much-does-it-stretch",
+      "first_solved_at": "2027-01-01T17:59:23.739Z",
+      "last_pushed_at": "2027-01-01T17:59:23.739Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
